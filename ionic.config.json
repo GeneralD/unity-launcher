@@ -2,5 +2,7 @@
   "name": "unity-launcher",
   "app_id": "1266de57",
   "type": "ionic-angular",
-  "integrations": {}
+  "integrations": {
+    "cordova": {}
+  }
 }
